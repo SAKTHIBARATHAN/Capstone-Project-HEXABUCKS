@@ -1,0 +1,31 @@
+# Node / React
+node_modules/
+build/
+dist/
+npm-debug.log
+yarn-error.log
+.env
+.env.local
+.DS_Store
+
+# .NET / Visual Studio
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.VS/
+.vs/
+.vscode/
+
+# NuGet / packages
+packages/
+*.nupkg
+
+# Database (SQL Server)
+*.mdf
+*.ldf
+*.ndf
+
+# OS files
+Thumbs.db

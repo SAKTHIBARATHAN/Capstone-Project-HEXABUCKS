@@ -1,0 +1,13 @@
+﻿using backend.DTO;
+
+namespace backend.Interface
+{
+    public interface ITimeSheetRepository
+    {
+        Task<List<TimeSheetDto>> GetAllAsync();
+        Task<int> SubmitTimeSheetAsync(TimeSheetDto dto);
+        Task<List<TimeSheetDto>> GetByEmployeeAsync(int employeeId);
+        Task<List<TimeSheetDto>> GetPendingApprovalsAsync(int managerId);
+        Task<bool> ApproveTimeSheetAsync(int timeSheetId, int approverId);
+    }
+}
